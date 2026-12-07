@@ -200,7 +200,7 @@ let TicTools = React.createClass({
 
 	login() {
 		this.setState({loading: true});
-		firebase.auth().signInWithRedirect(new firebase.auth.FacebookAuthProvider());
+		firebase.auth().signInWithPopup(new firebase.auth.FacebookAuthProvider());
 	},
 	logout() {
 		firebase.auth().signOut();
